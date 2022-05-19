@@ -8,25 +8,31 @@
 
 Duffel bag or backpack containing:
 - Standard First aid kit (see below)
-- Trauma aid kit (see below)
+- Trauma kit (see below)
 - n95 masks
 - Camping knife/multitool
-- flashlights (2)
-- emergency ration bars
-- tampons
+- mini flashlights (2)
+- energy bars
 - water filtration pills
-- water bottles
-- emergency blankets (2)
+- water bottle
+- emergency blankets
 - matches/lighters (2)
-- sleeping bag
+- sewing needles
+- folding toothbrush
+- floss
+- camping spork
+- camping can opener
+- emergen-c packets
+- travel-sized toothpaste
+- tampons
+- batteries
+- poncho
+- hand warmers
 - change of clothes
 - warm socks
 - underwear
-- toothbrush/toothpaste
-- battery operated radio
-- batteries
-- ponchos
-- hand warmers
+- extra phone charger
+- medication
 
 ### First aid
 
@@ -35,7 +41,7 @@ Duffel bag or backpack containing:
 - [Extra gloves](https://www.amazon.com/dp/B08XW67JBM?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - [Antibiotic ointment](https://www.amazon.com/dp/B003DR1N2Q?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - [Advil packets](https://www.amazon.com/dp/B0006SW71G?psc=1&ref=ppx_yo2ov_dt_b_product_details)
-- Immodium packets
+- Imodium packets
 
 ##### Surviveware kit contains:
 6” Shears(1), 600D Polyester Bag(1), Adhesive Bandages: Butterfly Closures(5), Butterfly(5), H-Shape(5), Large(2), Standard(20), Mini(5), Square Shape(5), Cotton Gauze Swabs(3), Cotton Swabs(10), Crepe Bandage(1), Emergency Blanket(1), Eye Pads(2), Hypoallergenic Tape(1), Nitrile Gloves(1), Personal Medicine Laminate Bag(1), Personal Medicine Mini Bags(5), PBT Conforming Bandage(1), Safety Pins(4), Splinter Probes(2), Strip Wound Closures(3), First Aid Guide(1), Triangular Bandage(1),Tweezer(1), Whistle(1)
@@ -52,6 +58,8 @@ Duffel bag or backpack containing:
 - [Nitrile gloves](https://www.amazon.com/dp/B08XW67JBM?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 
 ### Communication
+- battery operated AM/FM/shortwave radio
+- Portable ham radio/walkie talkie?
 
 ### Food
 
