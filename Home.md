@@ -74,6 +74,7 @@ Duffel bag or backpack containing:
 - [Trauma first aid kit](https://github.com/trachymedusa/doom/wiki#trauma-first-aid-kit)
 
 ### Communication
+
 - Battery operated AM/FM/shortwave radio
 - Portable ham radio/walkie talkie?
 - Shortwave radio?
@@ -91,5 +92,10 @@ Duffel bag or backpack containing:
 
 ### Meds
 
+- 30 day extra supply of all medications
+
 ### Pet care
 
+### Other emergency supplies
+
+- Fire hydrant
