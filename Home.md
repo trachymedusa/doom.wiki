@@ -45,6 +45,7 @@ Duffel bag or backpack containing:
 - [Pressure bandages](https://www.amazon.com/dp/B07RT6WKQK?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - [Quick Clot Gauze](https://www.amazon.com/dp/B07WW46HTF?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - [Tourniquet](https://www.amazon.com/dp/B003IR4NLO?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+- [Emergency blankets](https://www.amazon.com/Swiss-Safe-Emergency-Thermal-Blankets/dp/B08MHGKMBH/ref=sr_1_5)
 
 ### Communication
 
