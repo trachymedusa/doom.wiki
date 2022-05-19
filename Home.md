@@ -2,17 +2,20 @@
 
 ## On the go/short term
 
-### Emergency kit/bug-out bag
+### Emergency kit
+
+[Source](https://twitter.com/magpiekilljoy/status/1347018984672157697)
 
 Duffel bag or backpack containing:
-- First aid kit (see below)
+- Standard First aid kit (see below)
+- Trauma aid kit (see below)
 - n95 masks
-- pocket knife
+- Camping knife/multitool
 - flashlights (2)
 - emergency ration bars
 - tampons
-- water filters (2)
-- water bottle
+- water filtration pills
+- water bottles
 - emergency blankets (2)
 - matches/lighters (2)
 - sleeping bag
@@ -26,6 +29,9 @@ Duffel bag or backpack containing:
 - hand warmers
 
 ### First aid
+
+#### Regular first aid kit
+#### Trauma first aid kit
 
 ### Communication
 
