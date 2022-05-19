@@ -37,6 +37,9 @@ Duffel bag or backpack containing:
 - [Advil packets](https://www.amazon.com/dp/B0006SW71G?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - Immodium packets
 
+Surviveware kit contains:
+6” Shears(1), 600D Polyester Bag(1), Adhesive Bandages: Butterfly Closures(5), Butterfly(5), H-Shape(5), Large(2), Standard(20), Mini(5), Square Shape(5), Cotton Gauze Swabs(3), Cotton Swabs(10), Crepe Bandage(1), Emergency Blanket(1), Eye Pads(2), Hypoallergenic Tape(1), Nitrile Gloves(1), Personal Medicine Laminate Bag(1), Personal Medicine Mini Bags(5), PBT Conforming Bandage(1), Safety Pins(4), Splinter Probes(2), Strip Wound Closures(3), First Aid Guide(1), Triangular Bandage(1),Tweezer(1), Whistle(1)
+
 #### Trauma first aid kit
 - [Chest seals](https://www.amazon.com/dp/B003VSORKC?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - [Pressure bandages](https://www.amazon.com/dp/B07RT6WKQK?psc=1&ref=ppx_yo2ov_dt_b_product_details)
