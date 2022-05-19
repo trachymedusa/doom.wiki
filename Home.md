@@ -62,12 +62,6 @@ Duffel bag or backpack containing:
 - battery operated AM/FM/shortwave radio
 - Portable ham radio/walkie talkie?
 
-### Food
-
-### Water
-
-### Meds
-
 ### Pet care
 
 ## At home/long term
