@@ -84,6 +84,7 @@ Duffel bag or backpack containing:
 - Canned beans and vegetables
 - Dry bulk [beans](https://www.amazon.com/gp/product/B0754PLKSX/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1). 253 servings, shelf life: up to 30 years
 - Dry bulk [rice](https://www.amazon.com/gp/product/B00K5Y616S/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1). 242 Servings, shelf life: 7 years
+- Garden veggies
 
 ### Water
 
