@@ -33,6 +33,7 @@ Duffel bag or backpack containing:
 - underwear
 - extra phone charger
 - medication
+- sleeping bag
 
 ### First aid
 
