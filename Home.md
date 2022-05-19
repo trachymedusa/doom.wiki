@@ -51,6 +51,8 @@ Duffel bag or backpack containing:
 
 [Source](https://twitter.com/magpiekilljoy/status/1347019006662897665?s=20&t=bNLoxPq_-qi0BgC1oNCLmQ)
 
+[Stop the Bleed training](https://www.stopthebleed.org/training/)
+
 - [Chest seals](https://www.amazon.com/dp/B003VSORKC?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - [Pressure bandages](https://www.amazon.com/dp/B07RT6WKQK?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - [Quick Clot Gauze](https://www.amazon.com/dp/B07WW46HTF?psc=1&ref=ppx_yo2ov_dt_b_product_details)
