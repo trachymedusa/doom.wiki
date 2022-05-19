@@ -70,7 +70,13 @@ Duffel bag or backpack containing:
 
 ### First aid
 
+- [Regular first aid kit](https://github.com/trachymedusa/doom/wiki#regular-first-aid-kit)
+- [Trauma first aid kit](https://github.com/trachymedusa/doom/wiki#trauma-first-aid-kit)
+
 ### Communication
+- Battery operated AM/FM/shortwave radio
+- Portable ham radio/walkie talkie?
+- Shortwave radio?
 
 ### Food
 
@@ -79,6 +85,9 @@ Duffel bag or backpack containing:
 - Dry bulk [rice](https://www.amazon.com/gp/product/B00K5Y616S/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1). 242 Servings, shelf life: 7 years
 
 ### Water
+
+- Stash of bottled water
+- Collect and store rainwater?
 
 ### Meds
 
