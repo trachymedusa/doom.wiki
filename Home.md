@@ -31,7 +31,17 @@ Duffel bag or backpack containing:
 ### First aid
 
 #### Regular first aid kit
+[Surviveware Comprehensive Premium First Aid Kit](https://www.amazon.com/dp/B01HGSLB6K?psc=1&ref=ppx_yo2ov_dt_b_product_details), plus:
+- [Extra gloves](https://www.amazon.com/dp/B08XW67JBM?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+- [Antibiotic ointment](https://www.amazon.com/dp/B003DR1N2Q?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+- [Advil packets](https://www.amazon.com/dp/B0006SW71G?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+- Immodium packets
+
 #### Trauma first aid kit
+- [Chest seals](https://www.amazon.com/dp/B003VSORKC?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+- [Pressure bandages](https://www.amazon.com/dp/B07RT6WKQK?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+- [Quick Clot Gauze](https://www.amazon.com/dp/B07WW46HTF?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+- [Tourniquet](https://www.amazon.com/dp/B003IR4NLO?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 
 ### Communication
 
