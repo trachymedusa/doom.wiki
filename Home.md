@@ -51,14 +51,14 @@ Duffel bag or backpack containing:
 
 [Source](https://twitter.com/magpiekilljoy/status/1347019006662897665?s=20&t=bNLoxPq_-qi0BgC1oNCLmQ)
 
-[Stop the Bleed training](https://www.stopthebleed.org/training/)
-
 - [Chest seals](https://www.amazon.com/dp/B003VSORKC?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - [Pressure bandages](https://www.amazon.com/dp/B07RT6WKQK?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - [Quick Clot Gauze](https://www.amazon.com/dp/B07WW46HTF?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - [Tourniquet](https://www.amazon.com/dp/B003IR4NLO?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 - [Emergency blankets](https://www.amazon.com/Swiss-Safe-Emergency-Thermal-Blankets/dp/B08MHGKMBH/ref=sr_1_5)
 - [Nitrile gloves](https://www.amazon.com/dp/B08XW67JBM?psc=1&ref=ppx_yo2ov_dt_b_product_details)
+
+[Stop the Bleed training](https://www.stopthebleed.org/training/)
 
 ### Communication
 - battery operated AM/FM/shortwave radio
